@@ -1,3 +1,3 @@
 Welcome to the project-evoli wiki!
 
-Work in Progress
+Avaliable docs avaliable on the sidebar!
